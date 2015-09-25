@@ -1,4 +1,6 @@
 
+http://stackoverflow.com/questions/11699744/face-recognition-on-android
+
 https://github.com/bytedeco/javacv/blob/master/samples/FaceRecognizerInVideo.java
 
 http://docs.opencv.org/doc/tutorials/introduction/android_binary_package/O4A_SDK.html
